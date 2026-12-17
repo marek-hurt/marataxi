@@ -9,8 +9,10 @@ se načte okamžitě.
 | Soubor | K čemu je |
 | --- | --- |
 | `index.html` | Celá stránka — obsah, vzhled i strukturovaná data pohromadě |
-| `robots.txt` | Povoluje vyhledávačům indexaci, odkazuje na sitemapu |
+| `robots.txt` | Povoluje vyhledávačům i AI robotům indexaci, odkazuje na sitemapu |
 | `sitemap.xml` | Seznam stránek pro Google Search Console |
+| `llms.txt` | Vizitka pro AI asistenty (ChatGPT, Perplexity, Claude) |
+| `llms-full.txt` | Totéž podrobně — vozy, oblast, provozní doba, časté dotazy |
 
 ## Telefonní čísla
 
@@ -27,6 +29,15 @@ být i v Google Business Profile a v katalozích, jinak si je Google nespáruje.
   a ve strukturovaných datech
 
 Ceník na stránce záměrně není — cena se říká do telefonu.
+
+## Soubory pro AI asistenty
+
+`llms.txt` a `llms-full.txt` jsou textové vizitky pro ChatGPT, Perplexity
+a Claude — když se jich někdo zeptá na taxi v Lovosicích, čerpají odtud.
+Konkurence je má taky, tak ať nezaostáváme.
+
+**Když se změní telefon, vozy nebo oblast, je potřeba je upravit i tady** —
+ne jen v `index.html`.
 
 ## Fotky
 
