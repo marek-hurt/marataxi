@@ -104,16 +104,14 @@
   }
 
   /* ---- telefony: hlavní prvek stránky ---- */
-  .call-label {
-    margin: 0 0 11px;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--soft);
+  .tels {
+    display: grid;
+    gap: 11px;
+    max-width: 440px;
+    margin-left: auto;
+    margin-right: auto;
+    container-type: inline-size;
   }
-
-  .tels { display: grid; gap: 11px; }
 
   .tel {
     display: block;
@@ -121,7 +119,8 @@
     background: linear-gradient(170deg, #ffd34d, var(--accent) 62%);
     color: var(--ink);
     border-radius: 18px;
-    font-size: clamp(2.4rem, 13vw, 4rem);
+    font-size: clamp(2.4rem, 13vw, 4rem); /* zaloha pro stare prohlizece */
+    font-size: 16.5cqi;                   /* 16,5 % sirky ramecku - vyplni ho na kazde sirce */
     font-weight: 800;
     letter-spacing: -0.025em;
     text-decoration: none;
@@ -229,7 +228,6 @@
   }
   .cta h2 { margin-bottom: 6px; }
   .cta .tel-note { margin-bottom: 22px; }
-  .cta .tels { max-width: 420px; margin-left: auto; margin-right: auto; }
 
   footer {
     padding: 26px 20px 38px;
@@ -249,13 +247,12 @@
 
 <header class="hero">
   <div class="wrap">
-    <p class="eyebrow">Lovosice a okolí · 30+ let za volantem</p>
+    <p class="eyebrow">Lovosice a okolí · 30+ let s vámi</p>
 
     <h1><em>Nonstop</em>taxi Lovosice</h1>
 
     <p class="tagline">Jezdíme i ve tři ráno. Celý týden, bez výjimky.</p>
 
-    <p class="call-label">Volejte</p>
     <div class="tels">
       <a class="tel" href="tel:+420737526664">737 526 664</a>
       <a class="tel" href="tel:+420776295860">776 295 860</a>
