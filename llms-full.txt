@@ -1,11 +1,11 @@
-# MáraTaxi - kompletní informace
+# Mára Taxi - kompletní informace
 
 > Nonstop taxislužba v Lovosicích, Ústecký kraj, Česká republika.
 > Rodinná živnost s více než třicetiletou tradicí.
 
 ## Základní informace
 
-**Název:** MáraTaxi
+**Název:** Mára Taxi
 **Provozovatelé:** Jitka a Mára (manželé)
 **Lokalita:** Lovosice, Ústecký kraj, Česká republika
 **Telefon:** +420 737 526 664

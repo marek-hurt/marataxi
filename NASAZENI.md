@@ -1,4 +1,4 @@
-# Nasazení MáraTaxi na server
+# Nasazení Mára Taxi na server
 
 Návod pro správce serveru. Nahrazuje WordPress běžící na **marataxi.cz**
 statickým webem.

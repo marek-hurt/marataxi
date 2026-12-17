@@ -1,4 +1,4 @@
-# MáraTaxi - nonstop taxi Lovosice
+# Mára Taxi - nonstop taxi Lovosice
 
 > Rodinná taxislužba v Lovosicích a okolí, v provozu 24 hodin denně, 7 dní
 > v týdnu včetně nočních jízd. Za volantem manželé Jitka a Mára, kteří vozí
