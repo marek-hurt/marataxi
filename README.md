@@ -11,13 +11,14 @@ Webová vizitka taxislužby pro Lovosice. Jeden soubor, žádný build,
 | `robots.txt` | Povoluje vyhledávačům indexaci, odkazuje na sitemapu |
 | `sitemap.xml` | Seznam stránek pro Google Search Console |
 
-## ⚠️ Nutno vyměnit před spuštěním
+## Telefonní čísla
 
-V `index.html` je **zástupné telefonní číslo `777 123 456`** — je na 4 místech
-(titulek, meta description, tlačítko, patička) plus ve strukturovaných datech
-jako `+420777123456`. Všechna musí sedět, jinak se rozbije napojení na Google.
+Na stránce jsou dvě: **737 526 664** a **776 295 860**. Když se některé mění,
+je potřeba ho opravit všude — v titulku, v `description`, v obou tlačítkách,
+v patičce a v poli `telephone` ve strukturovaných datech. Stejné číslo musí
+být i v Google Business Profile a v katalozích, jinak si je Google nespáruje.
 
-Dál zkontrolovat:
+## Ještě zkontrolovat
 
 - **Adresa** v `address` — PSČ `410 02` a město podle skutečné provozovny
 - **Ceník** v sekci „Kolik to stojí“
@@ -41,7 +42,7 @@ dostat nedá.
 2. Kategorie: **Taxislužba** (hlavní), vedlejší *Letištní přeprava*
 3. Oblast působení: Lovosice, Terezín, Libochovice, Třebenice, Roudnice nad Labem
 4. Otevírací doba: **nonstop**
-5. Telefon a odkaz na web — stejné číslo jako na stránce
+5. Telefon a odkaz na web — stejná čísla jako na stránce
 6. Nahrát 5–10 fotek auta (zvenku, interiér, čisté sedačky)
 7. Ověřit zápis pohlednicí nebo telefonem
 
