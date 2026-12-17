@@ -156,20 +156,25 @@
   }
 
   /* ---- vozy ---- */
-  .cars { display: grid; gap: 13px; margin-top: 4px; }
+  .cars {
+    display: grid;
+    gap: 13px;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    margin-top: 4px;
+  }
   .car {
     padding: 20px 22px;
+    text-align: center;
     background: var(--panel);
     border: 1px solid var(--line);
     border-radius: 16px;
   }
   .car h3 {
-    margin: 0 0 5px;
+    margin: 0;
     font-size: 1.05rem;
     font-weight: 700;
     letter-spacing: -0.01em;
   }
-  .car p { margin: 0; font-size: 0.95rem; }
 
   /* ---- destinace ---- */
   .where {
@@ -269,14 +274,8 @@
     <section id="vozy">
       <h2>Čím vozíme</h2>
       <div class="cars">
-        <article class="car">
-          <h3>Škoda Superb</h3>
-          <p>Na delší trasy. Místo na nohy, kufr na zavazadla, klimatizace.</p>
-        </article>
-        <article class="car">
-          <h3>Toyota Yaris</h3>
-          <p>Na rychlé jízdy po městě. Hbitá a zaparkuje skoro všude.</p>
-        </article>
+        <article class="car"><h3>Škoda Superb</h3></article>
+        <article class="car"><h3>Toyota Yaris</h3></article>
       </div>
     </section>
 
