@@ -8,18 +8,18 @@
 ## Kontakt
 - Telefon: +420 737 526 664
 - Telefon: +420 776 295 860
-- Web: https://marataxi.cz
+- Web: https://www.marataxi.cz
 - Facebook: https://www.facebook.com/lovosicetaxi
 - Provoz: nonstop, 24/7, včetně nocí všedních dnů, víkendů i svátků
 
 ## Služby
-- [Nonstop a noční jízdy](https://marataxi.cz/#v-noci): odvoz v kteroukoliv
+- [Nonstop a noční jízdy](https://www.marataxi.cz/#v-noci): odvoz v kteroukoliv
   noční hodinu, i uprostřed týdne
-- [Jízdy po Lovosicích](https://marataxi.cz/#kam): odvoz po městě, k lékaři,
+- [Jízdy po Lovosicích](https://www.marataxi.cz/#kam): odvoz po městě, k lékaři,
   na nádraží, domů z restaurace
-- [Dlouhé trasy a letiště](https://marataxi.cz/#kam): letiště Praha,
+- [Dlouhé trasy a letiště](https://www.marataxi.cz/#kam): letiště Praha,
   Ústí nad Labem a dál po dohodě
-- [Naše vozy](https://marataxi.cz/#vozy): Škoda Superb na delší trasy,
+- [Naše vozy](https://www.marataxi.cz/#vozy): Škoda Superb na delší trasy,
   Toyota Yaris na jízdy po městě
 
 ## Oblast působení
@@ -27,5 +27,5 @@ Lovosice (hlavní působiště), Terezín, Libochovice, Třebenice,
 Roudnice nad Labem, Ústí nad Labem, letiště Praha.
 
 ## Další informace
-- [O nás - Jitka a Mára](https://marataxi.cz/#o-nas)
-- [Podrobné informace pro AI](https://marataxi.cz/llms-full.txt)
+- [O nás - Jitka a Mára](https://www.marataxi.cz/#o-nas)
+- [Podrobné informace pro AI](https://www.marataxi.cz/llms-full.txt)

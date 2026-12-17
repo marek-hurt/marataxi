@@ -1,6 +1,7 @@
 # Nasazení MáraTaxi na server
 
-Návod pro správce serveru. Nahrazuje stávající WordPress statickým webem.
+Návod pro správce serveru. Nahrazuje WordPress běžící na **marataxi.cz**
+statickým webem.
 
 Zdroj: **https://github.com/marek-hurt/marataxi** (tlačítko *Code → Download ZIP*,
 nebo `git clone`).
@@ -97,20 +98,25 @@ Mělo by jet na `https://`. Když certifikát chybí, Let's Encrypt přes certbo
 
 ---
 
-## 🔧 Jedna věc k úpravě, pokud to nepoběží na marataxi.cz
+## Doména: www i bez www
 
-V `index.html` a `sitemap.xml` je natvrdo `https://marataxi.cz` - v odkazu
-`canonical`, v Open Graph značkách a v sitemapě.
+Soubory odkazují na **`https://www.marataxi.cz`**, protože server už dnes
+přesměrovává apex na www. Tohle nastavení prosím zachovat:
 
-**Dokud to běží na jiné doméně, je to dobře** a nic se s tím nemusí dělat.
-Canonical říká Googlu „pravá verze je na marataxi.cz", takže se dočasná adresa
-nebude indexovat a nevznikne duplicitní obsah.
+- `marataxi.cz` → **301** → `www.marataxi.cz`
+- obě varianty musí odpovídat, ať návštěvník napíše cokoliv
+- certifikát musí pokrývat obě
 
-**Pokud tam ale má stránka bydlet natrvalo**, je potřeba `marataxi.cz`
-přepsat na skutečnou doménu. Jsou to čtyři místa v `index.html`
-(`canonical`, `og:url`, a dvě v JSON-LD) a tři v `sitemap.xml` a `robots.txt`.
+Kdyby se mělo přesměrování někdy otočit na verzi bez www, je potřeba
+zároveň přepsat adresy v souborech - jinak si Google bude myslet, že jde
+o dva weby se stejným obsahem, a rozdělí mezi ně hodnocení. Stačí dát vědět.
 
-Stačí dát vědět a přepíšeme to.
+## ⚠️ Číslo 797 351 507 na web nepatří
+
+Na stávajícím WordPressu je uvedené telefonní číslo **797 351 507**, které
+už neexistuje. Při nasazení se nesmí nikam přenést.
+
+Platná čísla jsou pouze **737 526 664** a **776 295 860**.
 
 ---
 
