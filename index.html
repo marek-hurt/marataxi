@@ -3,41 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
 
-<title>Taxi Lovosice — MaraTaxi, nonstop 737 526 664</title>
-<meta name="description" content="MaraTaxi — taxi Lovosice, nonstop. Volejte 737 526 664 nebo 776 295 860. Cena předem, platba kartou, odvoz po městě, na letiště i na dlouhé trasy.">
+<title>Taxi Lovosice nonstop — MaraTaxi, 737 526 664</title>
+<meta name="description" content="Nonstop taxi v Lovosicích. Za volantem manželé s třicetiletou praxí, klimatizovaný Superb a Toyota Yaris. Volejte 737 526 664 nebo 776 295 860.">
 <link rel="canonical" href="https://marataxi.cz/">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
-<meta property="og:title" content="Taxi Lovosice — MaraTaxi, nonstop">
-<meta property="og:description" content="Nonstop taxi v Lovosicích. Volejte 737 526 664 nebo 776 295 860 — cena předem, platba kartou.">
+<meta property="og:title" content="Taxi Lovosice nonstop — MaraTaxi">
+<meta property="og:description" content="Třicet let za volantem. Zvedneme to i ve tři ráno. Volejte 737 526 664.">
 <meta property="og:url" content="https://marataxi.cz/">
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f5b301'/><text x='16' y='23' font-size='20' font-weight='bold' text-anchor='middle' font-family='sans-serif'>M</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f5b301'/><text x='16' y='23' font-size='19' font-weight='bold' text-anchor='middle' font-family='sans-serif'>M</text></svg>">
 
 <style>
   :root {
-    --bg: #ffffff;
-    --text: #141413;
-    --soft: #5d5c57;
-    --line: #e4e3de;
+    --bg:     #0b0b09;
+    --panel:  #141411;
+    --line:   #26261f;
+    --text:   #f7f6f2;
+    --soft:   #9d9a90;
     --accent: #f5b301;
-    --dark: #141410;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #121210;
-      --text: #f4f3ef;
-      --soft: #a8a69f;
-      --line: #2e2e29;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #121210;
-    --text: #f4f3ef;
-    --soft: #a8a69f;
-    --line: #2e2e29;
+    --ink:    #16160f;
   }
 
   *, *::before, *::after { box-sizing: border-box; }
@@ -48,147 +36,223 @@
     color: var(--text);
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     font-size: 17px;
-    line-height: 1.55;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
     -webkit-text-size-adjust: 100%;
   }
 
-  .wrap { max-width: 620px; margin: 0 auto; padding: 0 16px; }
+  .wrap { max-width: 660px; margin: 0 auto; padding: 0 20px; }
 
-  /* ---- hlavní blok s telefonem ---- */
-  .top {
-    background: var(--dark);
-    color: #f7f6f2;
-    padding: 40px 0 44px;
+  /* ================= HERO ================= */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding: 54px 0 48px;
     text-align: center;
+    border-bottom: 1px solid var(--line);
+  }
+  /* světelný kužel – evokuje reflektory v noci */
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: -40% 50% auto -10%;
+    width: 120%;
+    height: 420px;
+    background: radial-gradient(
+      ellipse 60% 100% at 50% 0%,
+      rgba(245, 179, 1, 0.26),
+      transparent 68%
+    );
+    pointer-events: none;
+  }
+  .hero > * { position: relative; }
+
+  .eyebrow {
+    display: inline-block;
+    margin: 0 0 18px;
+    padding: 6px 15px;
+    border: 1px solid rgba(245, 179, 1, 0.35);
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
   }
 
   h1 {
-    margin: 0 0 4px;
-    font-size: clamp(1.35rem, 5vw, 1.85rem);
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    line-height: 1.25;
+    margin: 0 0 14px;
+    font-size: clamp(2.5rem, 12vw, 4.25rem);
+    font-weight: 800;
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+  }
+  h1 em {
+    display: block;
+    font-style: normal;
+    color: var(--accent);
   }
 
-  .claim {
-    margin: 0 0 26px;
-    font-size: 1rem;
-    color: rgba(247, 246, 242, 0.65);
+  .tagline {
+    max-width: 22ch;
+    margin: 0 auto 32px;
+    font-size: clamp(1.08rem, 3.6vw, 1.3rem);
+    font-weight: 500;
+    line-height: 1.35;
+    color: var(--soft);
   }
 
+  /* ---- telefony: hlavní prvek stránky ---- */
   .call-label {
-    margin: 0 0 10px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 0.1em;
+    margin: 0 0 11px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: rgba(247, 246, 242, 0.55);
+    color: var(--soft);
   }
 
-  /* Telefony = hlavní prvek stránky. Velké, klikací terče. */
-  .tels {
-    display: grid;
-    gap: 10px;
-    margin-bottom: 14px;
-  }
+  .tels { display: grid; gap: 11px; margin-bottom: 16px; }
 
   .tel {
     display: block;
-    padding: 18px 12px;
-    background: var(--accent);
-    color: #141410;
-    border-radius: 16px;
-    font-size: clamp(1.75rem, 8.5vw, 2.5rem);
+    padding: 19px 12px;
+    background: linear-gradient(170deg, #ffd34d, var(--accent) 62%);
+    color: var(--ink);
+    border-radius: 18px;
+    font-size: clamp(1.75rem, 8.5vw, 2.45rem);
     font-weight: 800;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.025em;
     text-decoration: none;
     white-space: nowrap;
+    box-shadow: 0 10px 30px -12px rgba(245, 179, 1, 0.55);
+    transition: transform 0.14s, box-shadow 0.14s;
   }
+  .tel:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -12px rgba(245, 179, 1, 0.7); }
   .tel:active { transform: translateY(1px); }
 
-  .tel-note {
-    margin: 0;
-    font-size: 0.9rem;
-    color: rgba(247, 246, 242, 0.6);
-  }
+  .tel-note { margin: 0; font-size: 0.9rem; color: var(--soft); }
 
-  /* ---- fakta ---- */
+  /* ================= PRUH S FAKTY ================= */
   .facts {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 1px;
     margin: 0;
     padding: 0;
     list-style: none;
-    background: var(--line);
     border-bottom: 1px solid var(--line);
   }
   .facts li {
-    background: var(--bg);
-    padding: 18px 10px;
+    padding: 22px 12px;
     text-align: center;
-    font-size: 0.88rem;
+    font-size: 0.84rem;
+    line-height: 1.3;
     color: var(--soft);
   }
+  .facts li + li { border-left: 1px solid var(--line); }
   .facts strong {
     display: block;
-    font-size: 1.02rem;
-    font-weight: 700;
-    color: var(--text);
-    margin-bottom: 1px;
+    margin-bottom: 3px;
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--accent);
   }
 
-  /* ---- obsah ---- */
-  main { padding: 36px 0 8px; }
+  /* ================= SEKCE ================= */
+  main { padding: 48px 0 0; }
+  section + section { margin-top: 46px; }
 
   h2 {
-    margin: 0 0 10px;
+    margin: 0 0 14px;
+    font-size: clamp(1.45rem, 5vw, 1.8rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+
+  p { margin: 0 0 1.05em; color: var(--soft); }
+  p:last-child { margin-bottom: 0; }
+
+  .lead {
     font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  /* ---- vozy ---- */
+  .cars { display: grid; gap: 13px; margin-top: 4px; }
+  .car {
+    padding: 20px 22px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+  .car h3 {
+    margin: 0 0 5px;
+    font-size: 1.05rem;
     font-weight: 700;
     letter-spacing: -0.01em;
   }
+  .car p { margin: 0; font-size: 0.95rem; }
 
-  p { margin: 0 0 1.1em; color: var(--soft); }
-
-  section + section { margin-top: 30px; }
-
+  /* ---- destinace ---- */
   .where {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     margin: 0;
     padding: 0;
     list-style: none;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
   }
   .where li {
+    padding: 6px 14px;
     border: 1px solid var(--line);
     border-radius: 999px;
-    padding: 5px 13px;
     font-size: 0.9rem;
     color: var(--soft);
   }
+
+  /* ================= ZÁVĚREČNÁ VÝZVA ================= */
+  .cta {
+    margin-top: 54px;
+    padding: 44px 20px 48px;
+    text-align: center;
+    background: var(--panel);
+    border-top: 1px solid var(--line);
+  }
+  .cta h2 { margin-bottom: 6px; }
+  .cta .tel-note { margin-bottom: 22px; }
+  .cta .tels { max-width: 420px; margin-left: auto; margin-right: auto; margin-bottom: 0; }
 
   footer {
-    margin-top: 40px;
-    border-top: 1px solid var(--line);
-    padding: 22px 0 36px;
-    font-size: 0.9rem;
-    color: var(--soft);
+    padding: 26px 20px 38px;
     text-align: center;
+    font-size: 0.86rem;
+    color: var(--soft);
   }
-  footer a { color: var(--text); font-weight: 600; }
+  footer p { margin: 0; color: inherit; }
+  footer a { color: var(--text); text-decoration: none; font-weight: 600; }
 
-  @media (max-width: 380px) {
+  @media (max-width: 400px) {
     .facts { grid-template-columns: 1fr; }
+    .facts li + li { border-left: 0; border-top: 1px solid var(--line); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition-duration: 0.01ms !important; }
   }
 </style>
 </head>
 <body>
 
-<header class="top">
+<header class="hero">
   <div class="wrap">
-    <h1>Taxi Lovosice</h1>
-    <p class="claim">MaraTaxi — nonstop, cena předem</p>
+    <p class="eyebrow">Nonstop · Lovosice a okolí</p>
+
+    <h1>Taxi<br><em>Lovosice</em></h1>
+
+    <p class="tagline">Třicet let za volantem. Zvedneme to i ve tři ráno.</p>
 
     <p class="call-label">Zavolejte</p>
     <div class="tels">
@@ -196,25 +260,56 @@
       <a class="tel" href="tel:+420776295860">776 295 860</a>
     </div>
 
-    <p class="tel-note">Bereme telefon ve dne v noci, 7 dní v týdnu.</p>
+    <p class="tel-note">Ve dne v noci, sedm dní v týdnu.</p>
   </div>
 </header>
 
 <ul class="facts">
-  <li><strong>Nonstop</strong> 24 hodin denně</li>
-  <li><strong>Cena předem</strong> žádná překvapení</li>
-  <li><strong>Kartou i hotově</strong> platba ve voze</li>
+  <li><strong>30 let</strong> za volantem</li>
+  <li><strong>24/7</strong> bereme telefon</li>
+  <li><strong>2 vozy</strong> vždy klimatizované</li>
 </ul>
 
 <div class="wrap">
   <main>
 
     <section>
+      <h2>O nás</h2>
+      <p class="lead">
+        Nepošleme vám cizího řidiče. Přijedeme my dva — manželé,
+        kteří se v tomhle řemesle potkali a zůstali u něj třicet let.
+      </p>
+      <p>
+        Za tu dobu jsme poznali každou zkratku v okolí a naučili se,
+        že na čas se dá spolehnout jen tehdy, když si ho pohlídáte sami.
+        Čisté auto, klimatizace a slušné jednání nejsou nadstandard,
+        ale samozřejmost.
+      </p>
+      <p>
+        Naše taxislužba nikdy nebyla pračkou na peníze. Vždycky jen
+        poctivým živobytím — a tak to zůstane.
+      </p>
+    </section>
+
+    <section>
+      <h2>Čím vozíme</h2>
+      <div class="cars">
+        <article class="car">
+          <h3>Škoda Superb</h3>
+          <p>Na delší trasy. Místo na nohy, kufr na zavazadla, klimatizace.</p>
+        </article>
+        <article class="car">
+          <h3>Toyota Yaris</h3>
+          <p>Na rychlé jízdy po městě. Hbitá a zaparkuje skoro všude.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
       <h2>Kam vás odvezeme</h2>
       <p>
-        Jízdy po Lovosicích a okolí, odvoz domů z restaurace, k lékaři
-        nebo na nádraží. Jezdíme i na delší trasy — letiště Praha,
-        Ústí nad Labem, Terezín a kamkoliv dál po dohodě.
+        Po Lovosicích i na dlouhé trasy — na letiště, na vlak, k lékaři
+        nebo domů z oslavy. Cenu řekneme do telefonu, ještě než nasednete.
       </p>
       <ul class="where">
         <li>Lovosice</li>
@@ -227,25 +322,21 @@
       </ul>
     </section>
 
-    <section>
-      <h2>Kolik to stojí</h2>
-      <p>
-        Ve městě 25 Kč za kilometr, nástupní sazba 40 Kč.
-        U delších tras se domluvíme na pevné ceně předem — řekneme
-        vám ji do telefonu, ještě než nasednete.
-      </p>
-    </section>
-
   </main>
-
-  <footer>
-    <p>
-      MaraTaxi · Lovosice · nonstop<br>
-      <a href="tel:+420737526664">737 526 664</a> ·
-      <a href="tel:+420776295860">776 295 860</a>
-    </p>
-  </footer>
 </div>
+
+<section class="cta">
+  <h2>Potřebujete odvézt?</h2>
+  <p class="tel-note">Stačí zavolat. Domluvíme se za půl minuty.</p>
+  <div class="tels">
+    <a class="tel" href="tel:+420737526664">737 526 664</a>
+    <a class="tel" href="tel:+420776295860">776 295 860</a>
+  </div>
+</section>
+
+<footer>
+  <p>MaraTaxi · Lovosice · nonstop · 30 let na silnici</p>
+</footer>
 
 <script type="application/ld+json">
 {
@@ -253,7 +344,8 @@
   "@type": "LocalBusiness",
   "additionalType": "https://schema.org/TaxiService",
   "name": "MaraTaxi",
-  "description": "Nonstop taxislužba v Lovosicích. Jízdy po městě, odvoz na letiště a dlouhé trasy, cena domluvená předem.",
+  "slogan": "Třicet let za volantem",
+  "description": "Nonstop taxislužba v Lovosicích s třicetiletou tradicí. Za volantem manželé, klimatizovaná Škoda Superb a Toyota Yaris. Jízdy po městě, odvoz na letiště a dlouhé trasy.",
   "url": "https://marataxi.cz/",
   "telephone": ["+420737526664", "+420776295860"],
   "priceRange": "$$",

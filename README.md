@@ -1,7 +1,8 @@
 # MaraTaxi
 
-Webová vizitka taxislužby pro Lovosice. Jeden soubor, žádný build,
-žádné externí požadavky — stránka se načte okamžitě.
+Webová vizitka taxislužby pro Lovosice — rodinná firma s třicetiletou
+tradicí. Jeden soubor, žádný build, žádné externí požadavky; stránka
+se načte okamžitě.
 
 ## Soubory
 
@@ -20,10 +21,18 @@ být i v Google Business Profile a v katalozích, jinak si je Google nespáruje.
 
 ## Ještě zkontrolovat
 
-- **Adresa** v `address` — PSČ `410 02` a město podle skutečné provozovny
-- **Ceník** v sekci „Kolik to stojí“
+- **Adresa** v `address` — PSČ `410 02` je obecné pro Lovosice; upravit
+  podle skutečné provozovny
 - **Doména** `marataxi.cz` — v `canonical`, `og:url`, `sitemap.xml`, `robots.txt`
   a ve strukturovaných datech
+
+Ceník na stránce záměrně není — cena se říká do telefonu.
+
+## Fotky
+
+Největší zbývající vizuální vylepšení jsou **vlastní fotky obou vozů**.
+Stačí je nahrát do repozitáře a vložit do sekce „Čím vozíme“. Zároveň
+pomůžou v Business Profilu, kde fotky přímo ovlivňují pořadí.
 
 ---
 
@@ -74,7 +83,7 @@ nesrovnalosti v telefonu nebo adrese pozici zhoršují.
 - Titulek s městem i telefonem — konkurence cílí titulkem na dvě města naráz,
   tenhle míří jen na „taxi Lovosice“
 - `LocalBusiness` strukturovaná data: telefon, oblast, nonstop doba, platby
-- Popisek (meta description) s městem a číslem
+- Popisek (meta description) s městem, čísly a třicetiletou praxí
 - Jeden soubor bez externích skriptů a fontů → maximální rychlost načtení
 - Mobilní zobrazení s telefonem jako hlavním prvkem
 - `canonical`, Open Graph, `robots.txt`, `sitemap.xml`
