@@ -1,4 +1,4 @@
-# MaraTaxi
+# MáraTaxi
 
 Webová vizitka taxislužby pro Lovosice — rodinná firma s třicetiletou
 tradicí. Jeden soubor, žádný build, žádné externí požadavky; stránka
@@ -58,7 +58,7 @@ dopad.
 Mapový zápis se zobrazuje **nad** běžnými výsledky. Bez něj se na první místo
 dostat nedá.
 
-1. Založit na [business.google.com](https://business.google.com) zápis „MaraTaxi“
+1. Založit na [business.google.com](https://business.google.com) zápis „MáraTaxi“
 2. Kategorie: **Taxislužba** (hlavní), vedlejší *Letištní přeprava*
 3. Oblast působení: Lovosice, Terezín, Libochovice, Třebenice, Roudnice nad Labem
 4. Otevírací doba: **nonstop**
