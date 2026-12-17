@@ -1,6 +1,6 @@
 # MaraTaxi
 
-Webová vizitka taxislužby pro Litoměřice a Lovosice. Jeden soubor, žádný build,
+Webová vizitka taxislužby pro Lovosice. Jeden soubor, žádný build,
 žádné externí požadavky — stránka se načte okamžitě.
 
 ## Soubory
@@ -19,7 +19,7 @@ jako `+420777123456`. Všechna musí sedět, jinak se rozbije napojení na Googl
 
 Dál zkontrolovat:
 
-- **Adresa** v `address` — PSČ a město podle skutečné provozovny
+- **Adresa** v `address` — PSČ `410 02` a město podle skutečné provozovny
 - **Ceník** v sekci „Kolik to stojí“
 - **Doména** `marataxi.cz` — v `canonical`, `og:url`, `sitemap.xml`, `robots.txt`
   a ve strukturovaných datech
@@ -28,7 +28,7 @@ Dál zkontrolovat:
 
 # Jak se dostat v Googlu nahoru
 
-Pořadí u dotazu „taxi Litoměřice“ rozhoduje z větší části **Google Business
+Pořadí u dotazu „taxi Lovosice“ rozhoduje z větší části **Google Business
 Profile**, ne web. Následující kroky jsou seřazené podle toho, co má největší
 dopad.
 
@@ -39,7 +39,7 @@ dostat nedá.
 
 1. Založit na [business.google.com](https://business.google.com) zápis „MaraTaxi“
 2. Kategorie: **Taxislužba** (hlavní), vedlejší *Letištní přeprava*
-3. Oblast působení: Litoměřice, Lovosice, Terezín, Roudnice nad Labem
+3. Oblast působení: Lovosice, Terezín, Libochovice, Třebenice, Roudnice nad Labem
 4. Otevírací doba: **nonstop**
 5. Telefon a odkaz na web — stejné číslo jako na stránce
 6. Nahrát 5–10 fotek auta (zvenku, interiér, čisté sedačky)
@@ -70,9 +70,10 @@ nesrovnalosti v telefonu nebo adrese pozici zhoršují.
 
 ## Co už je hotové na stránce
 
-- Titulek s městy i telefonem — stejná strategie, jakou má konkurence
+- Titulek s městem i telefonem — konkurence cílí titulkem na dvě města naráz,
+  tenhle míří jen na „taxi Lovosice“
 - `LocalBusiness` strukturovaná data: telefon, oblast, nonstop doba, platby
-- Popisek (meta description) s městy a číslem
+- Popisek (meta description) s městem a číslem
 - Jeden soubor bez externích skriptů a fontů → maximální rychlost načtení
 - Mobilní zobrazení s telefonem jako hlavním prvkem
 - `canonical`, Open Graph, `robots.txt`, `sitemap.xml`
