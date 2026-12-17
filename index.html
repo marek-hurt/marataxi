@@ -176,6 +176,32 @@
     letter-spacing: -0.01em;
   }
 
+  /* ---- caste dotazy ---- */
+  .faq { border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 0;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    list-style: none;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: "+";
+    flex-shrink: 0;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1;
+  }
+  .faq details[open] summary::after { content: "-"; }
+  .faq details p { margin: 0 0 16px; font-size: 0.95rem; }
+
   /* ---- destinace ---- */
   .where {
     display: flex;
@@ -296,6 +322,51 @@
       </ul>
     </section>
 
+    <section id="dotazy">
+      <h2>Časté dotazy</h2>
+      <div class="faq">
+        <details>
+          <summary>Jezdíte opravdu nonstop?</summary>
+          <p>
+            Ano. Telefon bereme 24 hodin denně, sedm dní v týdnu, včetně
+            nocí ve všední dny a o svátcích.
+          </p>
+        </details>
+        <details>
+          <summary>Platí se v noci víc?</summary>
+          <p>
+            Ne. Noční jízda stojí stejně jako ta v poledne, příplatek
+            za noc neúčtujeme.
+          </p>
+        </details>
+        <details>
+          <summary>Kolik bude jízda stát?</summary>
+          <p>
+            Cenu řekneme rovnou do telefonu, ještě než nastoupíte.
+            U delších tras domluvíme pevnou částku za celou cestu.
+          </p>
+        </details>
+        <details>
+          <summary>Můžu platit kartou?</summary>
+          <p>Ano, ve voze zaplatíte hotově i kartou.</p>
+        </details>
+        <details>
+          <summary>Musím jízdu objednávat dopředu?</summary>
+          <p>
+            Nemusíte. Stačí zavolat a domluvíme se hned. Objednat
+            předem samozřejmě jde taky.
+          </p>
+        </details>
+        <details>
+          <summary>Odvezete mě na letiště?</summary>
+          <p>
+            Ano, jezdíme na letiště Praha. Cenu domluvíme předem
+            po telefonu.
+          </p>
+        </details>
+      </div>
+    </section>
+
   </main>
 </div>
 
@@ -329,6 +400,12 @@
   "priceRange": "$$",
   "currenciesAccepted": "CZK",
   "paymentAccepted": "Hotově, platební karta",
+  "sameAs": ["https://www.facebook.com/lovosicetaxi"],
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 50.5153,
+    "longitude": 14.0506
+  },
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Lovosice",
@@ -352,6 +429,45 @@
     "opens": "00:00",
     "closes": "23:59"
   }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jezdíte opravdu nonstop?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ano. Telefon bereme 24 hodin denně, sedm dní v týdnu, včetně nocí ve všední dny a o svátcích." }
+    },
+    {
+      "@type": "Question",
+      "name": "Platí se v noci víc?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ne. Noční jízda stojí stejně jako ta v poledne, příplatek za noc neúčtujeme." }
+    },
+    {
+      "@type": "Question",
+      "name": "Kolik bude jízda stát?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Cenu řekneme rovnou do telefonu, ještě než nastoupíte. U delších tras domluvíme pevnou částku za celou cestu." }
+    },
+    {
+      "@type": "Question",
+      "name": "Můžu platit kartou?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ano, ve voze zaplatíte hotově i kartou." }
+    },
+    {
+      "@type": "Question",
+      "name": "Musím jízdu objednávat dopředu?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Nemusíte. Stačí zavolat a domluvíme se hned. Objednat předem samozřejmě jde taky." }
+    },
+    {
+      "@type": "Question",
+      "name": "Odvezete mě na letiště?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ano, jezdíme na letiště Praha. Cenu domluvíme předem po telefonu." }
+    }
+  ]
 }
 </script>
 
