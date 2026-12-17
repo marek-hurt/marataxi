@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaraTaxi — spolehlivá taxislužba</title>
+<meta name="description" content="MaraTaxi — spolehlivá a férová taxislužba. Odvoz po městě i na dlouhé trasy, letiště, nonstop na telefonu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="#top">
+    <span class="logo-mark" aria-hidden="true"></span>
+    Mara<strong>Taxi</strong>
+  </a>
+  <nav class="nav">
+    <a href="#sluzby">Služby</a>
+    <a href="#cenik">Ceník</a>
+    <a href="#o-mne">O mně</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="btn btn-call" href="tel:+420000000000">
+    <span aria-hidden="true">📞</span> Zavolat
+  </a>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Nonstop na telefonu</p>
+      <h1>Odvezu vás<br>včas a za férovou cenu.</h1>
+      <p class="lede">
+        Taxislužba po městě i na dlouhé trasy. Letiště, nádraží, svatby,
+        firemní jízdy — stačí zavolat a domluvíme se.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+420000000000">Zavolat teď</a>
+        <a class="btn btn-ghost" href="#kontakt">Napsat poptávku</a>
+      </div>
+      <ul class="hero-badges">
+        <li>Cena předem</li>
+        <li>Platba kartou</li>
+        <li>Klimatizované vozidlo</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="sluzby" class="section">
+    <h2>Co vozím</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Jízdy po městě</h3>
+        <p>Rychlý odvoz tam, kam potřebujete. Domů z práce, na schůzku, k lékaři.</p>
+      </article>
+      <article class="card">
+        <h3>Letiště a nádraží</h3>
+        <p>Přistavím vůz včas, pohlídám si odlet i zpoždění. Cenu znáte dopředu.</p>
+      </article>
+      <article class="card">
+        <h3>Dlouhé trasy</h3>
+        <p>Cesty mezi městy i do zahraničí. Domluvíme pevnou cenu za celou trasu.</p>
+      </article>
+      <article class="card">
+        <h3>Společenské akce</h3>
+        <p>Svatby, oslavy, firemní večírky — odvezu vás tam i bezpečně zpátky.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="cenik" class="section section-alt">
+    <h2>Ceník</h2>
+    <p class="section-note">Orientační ceny. U delších tras se vždy domluvíme na pevné částce předem.</p>
+    <div class="pricing">
+      <div class="price-row">
+        <span class="price-label">Nástupní sazba</span>
+        <span class="price-value">40 Kč</span>
+      </div>
+      <div class="price-row">
+        <span class="price-label">Jízda ve městě</span>
+        <span class="price-value">25 Kč / km</span>
+      </div>
+      <div class="price-row">
+        <span class="price-label">Mimo město</span>
+        <span class="price-value">20 Kč / km</span>
+      </div>
+      <div class="price-row">
+        <span class="price-label">Čekání</span>
+        <span class="price-value">4 Kč / min</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="o-mne" class="section">
+    <div class="about">
+      <div>
+        <h2>O mně</h2>
+        <p>
+          Jmenuji se Marek a za volantem jsem přes patnáct let. Vozím lidi proto,
+          že mě baví potkávat se s nimi — a protože vím, jak je důležité dorazit včas.
+        </p>
+        <p>
+          Žádné objížďky, žádné překvapení na taxametru. Cenu řeknu předem,
+          vůz mám čistý a klimatizovaný a telefon beru i v noci.
+        </p>
+      </div>
+      <ul class="stats">
+        <li><strong>15+</strong> let za volantem</li>
+        <li><strong>24/7</strong> na telefonu</li>
+        <li><strong>4 místa</strong> pro cestující</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="kontakt" class="section section-alt">
+    <h2>Objednat jízdu</h2>
+    <p class="section-note">Nejrychlejší je zavolat. Když se vám nechce telefonovat, napište mi.</p>
+
+    <div class="contact">
+      <form class="form" id="poptavka">
+        <div class="field">
+          <label for="jmeno">Jméno</label>
+          <input id="jmeno" name="jmeno" type="text" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="telefon">Telefon</label>
+          <input id="telefon" name="telefon" type="tel" required autocomplete="tel">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="odkud">Odkud</label>
+            <input id="odkud" name="odkud" type="text" required>
+          </div>
+          <div class="field">
+            <label for="kam">Kam</label>
+            <input id="kam" name="kam" type="text" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="kdy">Kdy</label>
+          <input id="kdy" name="kdy" type="datetime-local">
+        </div>
+        <div class="field">
+          <label for="poznamka">Poznámka</label>
+          <textarea id="poznamka" name="poznamka" rows="3" placeholder="Počet osob, zavazadla, dětská sedačka…"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Odeslat poptávku</button>
+        <p class="form-note">Formulář otevře váš e-mailový klient s předvyplněnou zprávou.</p>
+      </form>
+
+      <aside class="contact-card">
+        <h3>Kontakt</h3>
+        <p><a class="contact-link" href="tel:+420000000000">+420 000 000 000</a></p>
+        <p><a class="contact-link" href="mailto:info@marataxi.cz">info@marataxi.cz</a></p>
+        <dl class="hours">
+          <dt>Provozní doba</dt>
+          <dd>Nonstop, 7 dní v týdnu</dd>
+          <dt>Oblast</dt>
+          <dd>Město a okolí, dlouhé trasy po dohodě</dd>
+          <dt>Platba</dt>
+          <dd>Hotově i kartou</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="rok">2026</span> MaraTaxi</p>
+  <p><a href="tel:+420000000000">+420 000 000 000</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
