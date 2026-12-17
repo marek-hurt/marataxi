@@ -1,33 +1,83 @@
 # MaraTaxi
 
-Jednoduchá webová vizitka taxislužby. Statický web — tři soubory, žádný build, žádné závislosti.
+Webová vizitka taxislužby pro Litoměřice a Lovosice. Jeden soubor, žádný build,
+žádné externí požadavky — stránka se načte okamžitě.
 
 ## Soubory
 
 | Soubor | K čemu je |
 | --- | --- |
-| `index.html` | Veškerý obsah stránky (texty, ceník, kontakty) |
-| `styles.css` | Vzhled — barvy, rozložení, mobilní zobrazení |
-| `script.js` | Odeslání poptávkového formuláře a rok v patičce |
+| `index.html` | Celá stránka — obsah, vzhled i strukturovaná data pohromadě |
+| `robots.txt` | Povoluje vyhledávačům indexaci, odkazuje na sitemapu |
+| `sitemap.xml` | Seznam stránek pro Google Search Console |
 
-## Jak si stránku prohlédnout
+## ⚠️ Nutno vyměnit před spuštěním
 
-Stačí otevřít `index.html` dvojklikem v prohlížeči.
+V `index.html` je **zástupné telefonní číslo `777 123 456`** — je na 4 místech
+(titulek, meta description, tlačítko, patička) plus ve strukturovaných datech
+jako `+420777123456`. Všechna musí sedět, jinak se rozbije napojení na Google.
 
-## Co je potřeba doplnit
+Dál zkontrolovat:
 
-V souborech jsou zatím zástupné údaje. Před zveřejněním vyměnit:
+- **Adresa** v `address` — PSČ a město podle skutečné provozovny
+- **Ceník** v sekci „Kolik to stojí“
+- **Doména** `marataxi.cz` — v `canonical`, `og:url`, `sitemap.xml`, `robots.txt`
+  a ve strukturovaných datech
 
-- **Telefon** — `+420000000000` v `index.html` (na 4 místech: hlavička, hero, kontakt, patička)
-- **E-mail** — `info@marataxi.cz` v `index.html` a v `script.js` (konstanta `EMAIL`)
-- **Ceník** — sekce `#cenik` v `index.html`
-- **Text „O mně“** — sekce `#o-mne` v `index.html`
-- **Město / oblast působení** — hero a kontaktní karta
+---
 
-## Zveřejnění přes GitHub Pages
+# Jak se dostat v Googlu nahoru
 
-1. V repozitáři: **Settings → Pages**
-2. *Source*: **Deploy from a branch**
-3. *Branch*: `main`, složka `/ (root)` → **Save**
+Pořadí u dotazu „taxi Litoměřice“ rozhoduje z větší části **Google Business
+Profile**, ne web. Následující kroky jsou seřazené podle toho, co má největší
+dopad.
 
-Za chvíli web poběží na `https://marek-hurt.github.io/marataxi/`.
+## 1. Google Business Profile — největší páka
+
+Mapový zápis se zobrazuje **nad** běžnými výsledky. Bez něj se na první místo
+dostat nedá.
+
+1. Založit na [business.google.com](https://business.google.com) zápis „MaraTaxi“
+2. Kategorie: **Taxislužba** (hlavní), vedlejší *Letištní přeprava*
+3. Oblast působení: Litoměřice, Lovosice, Terezín, Roudnice nad Labem
+4. Otevírací doba: **nonstop**
+5. Telefon a odkaz na web — stejné číslo jako na stránce
+6. Nahrát 5–10 fotek auta (zvenku, interiér, čisté sedačky)
+7. Ověřit zápis pohlednicí nebo telefonem
+
+## 2. Recenze
+
+Nejsilnější faktor po samotném zápisu. Po každé jízdě poprosit zákazníka
+o hodnocení — stačí QR kód na kartičce ve voze odkazující na recenzní
+formulář. Na každou recenzi odpovědět, i na tu špatnou.
+
+## 3. Vlastní doména
+
+`marataxi.cz` působí v hledání lépe než `marek-hurt.github.io/marataxi`
+a dá se nastavit zdarma na GitHub Pages (Settings → Pages → Custom domain).
+
+## 4. Google Search Console
+
+Zaregistrovat web na [search.google.com/search-console](https://search.google.com/search-console),
+vložit `sitemap.xml` a požádat o indexaci. Ukáže, na které dotazy se web
+zobrazuje a kde je pořadí slabé.
+
+## 5. Zápisy v katalozích
+
+Stejné jméno, adresa a telefon (přesně ve stejném tvaru) na: Firmy.cz,
+Mapy.cz, Zlaté stránky, Najisto.cz. Google si tyhle zmínky ověřuje mezi sebou —
+nesrovnalosti v telefonu nebo adrese pozici zhoršují.
+
+## Co už je hotové na stránce
+
+- Titulek s městy i telefonem — stejná strategie, jakou má konkurence
+- `LocalBusiness` strukturovaná data: telefon, oblast, nonstop doba, platby
+- Popisek (meta description) s městy a číslem
+- Jeden soubor bez externích skriptů a fontů → maximální rychlost načtení
+- Mobilní zobrazení s telefonem jako hlavním prvkem
+- `canonical`, Open Graph, `robots.txt`, `sitemap.xml`
+
+## Zveřejnění
+
+**Settings → Pages** → *Source*: `Deploy from a branch` → branch `main`,
+složka `/ (root)` → **Save**.
