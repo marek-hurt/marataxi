@@ -1,4 +1,4 @@
-# MáraTaxi — kompletní informace
+# MáraTaxi - kompletní informace
 
 > Nonstop taxislužba v Lovosicích, Ústecký kraj, Česká republika.
 > Rodinná živnost s více než třicetiletou tradicí.
@@ -17,7 +17,7 @@
 
 | Den | Provozní doba |
 |-----|---------------|
-| Pondělí – Neděle | NONSTOP, 24 hodin denně |
+| Pondělí - Neděle | NONSTOP, 24 hodin denně |
 
 Jezdíme i v noci ve všední dny, o víkendech a o svátcích. Noční jízdy
 nejsou příplatková výjimka, ale běžná součást provozu.
@@ -48,7 +48,7 @@ Oba vozy jsou klimatizované a udržované v čistotě.
 
 ## Oblast působení
 
-- **Lovosice** — hlavní působiště
+- **Lovosice** - hlavní působiště
 - Terezín
 - Libochovice
 - Třebenice
@@ -63,7 +63,7 @@ Jsme Jitka a Mára. Manželé, kteří vozí zákazníky už přes třicet let.
 Tahle práce pro nás není brigáda po zaměstnání, ale živnost. Čisté auto,
 klimatizace a slušné jednání nejsou nadstandard, ale samozřejmost.
 
-Naše taxislužba nikdy nebyla pračkou na peníze — vždycky jen poctivým
+Naše taxislužba nikdy nebyla pračkou na peníze - vždycky jen poctivým
 živobytím.
 
 ## Často kladené otázky
