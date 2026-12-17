@@ -30,7 +30,7 @@ Za noční jízdy neúčtujeme příplatek - v noci platí stejná cena jako př
 
 Cenu sdělujeme předem po telefonu, ještě než zákazník nastoupí.
 U delších tras se domlouvá pevná částka za celou cestu.
-Platba hotově i platební kartou ve voze.
+Platba hotově, platební kartou i QR kódem ve voze.
 
 ## Vozy
 
@@ -48,7 +48,7 @@ Oba vozy jsou klimatizované a udržované v čistotě.
 - Odvoz na letiště Praha
 - Dlouhé trasy po dohodě (Ústí nad Labem a dál)
 - Odvoz ze společenských akcí a oslav
-- Platba hotově i kartou
+- Platba hotově, kartou i QR kódem
 
 ## Oblast působení
 
@@ -85,7 +85,7 @@ Cenu řekneme rovnou do telefonu, ještě než nastoupíte. U delších tras
 domluvíme pevnou částku za celou trasu.
 
 **Mohu platit kartou?**
-Ano, ve voze lze platit hotově i kartou.
+Ano. Ve voze lze platit hotově, platební kartou i QR kódem.
 
 **Kolik osob odvezete?**
 Vozy jsou osobní, pro čtyři cestující. Na delší trasy se zavazadly

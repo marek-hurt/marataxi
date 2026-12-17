@@ -27,7 +27,7 @@ Kategorie:  Taxislužba
 
 ```
 Nonstop taxi Lovosice. Jezdíme i v noci za stejnou cenu jako přes den.
-Jitka a Mára, manželé za volantem přes 30 let. Platba kartou i hotově.
+Jitka a Mára, manželé za volantem přes 30 let. Platba kartou, hotově i QR.
 ```
 
 ### Delší popis
@@ -41,7 +41,7 @@ Za noční jízdu neúčtujeme příplatek, platí stejná cena jako přes den.
 Cenu řekneme předem po telefonu, ještě než nastoupíte.
 
 K dispozici je klimatizovaná Škoda Superb na delší trasy a Toyota Yaris
-na jízdy po městě. Platit lze hotově i kartou.
+na jízdy po městě. Platit lze hotově, kartou i QR kódem.
 
 Obsluhujeme Lovosice, Terezín, Libochovice, Třebenice, Roudnici nad Labem
 a Ústí nad Labem. Jezdíme i na letiště Praha.
