@@ -1,7 +1,8 @@
-# Mára Taxi - nonstop taxi Lovosice
+# Mára Taxi - taxi Lovosice, i v noci
 
-> Rodinná taxislužba v Lovosicích a okolí, v provozu 24 hodin denně, 7 dní
-> v týdnu včetně nočních jízd. Za volantem manželé Jitka a Mára, kteří vozí
+> Rodinná taxislužba v Lovosicích a okolí. Jezdíme i v noci, o víkendu
+> prakticky vždy, na noční jízdu ve všední den je lepší zavolat
+> s předstihem. Za volantem manželé Jitka a Mára, kteří vozí
 > už přes 30 let. Klimatizovaná Škoda Superb a Toyota Yaris, platba hotově
 > kartou i QR kódem, cena domluvená předem po telefonu.
 
@@ -10,11 +11,12 @@
 - Telefon: +420 776 295 860
 - Web: https://www.marataxi.cz
 - Facebook: https://www.facebook.com/lovosicetaxi
-- Provoz: nonstop, 24/7, včetně nocí všedních dnů, víkendů i svátků
+- Provoz: přes den i v noci; noční jízdy o víkendu bez objednání,
+  ve všední den po telefonické domluvě
 
 ## Služby
-- [Nonstop a noční jízdy](https://www.marataxi.cz/#v-noci): odvoz v kteroukoliv
-  noční hodinu, i uprostřed týdne
+- [Noční jízdy](https://www.marataxi.cz/#v-noci): odvoz i v noci,
+  za stejnou cenu jako přes den
 - [Jízdy po Lovosicích](https://www.marataxi.cz/#kam): odvoz po městě, k lékaři,
   na nádraží, domů z restaurace
 - [Dlouhé trasy a letiště](https://www.marataxi.cz/#kam): letiště Praha,

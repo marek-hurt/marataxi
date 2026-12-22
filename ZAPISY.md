@@ -19,14 +19,14 @@ Telefon 1:  +420 737 526 664
 Telefon 2:  +420 776 295 860
 Web:        https://www.marataxi.cz
 Facebook:   https://www.facebook.com/lovosicetaxi
-Doba:       nonstop, 24 hodin denně, 7 dní v týdnu
+Doba:       přes den i v noci, bez pevné zavírací doby
 Kategorie:  Taxislužba
 ```
 
 ### Krátký popis (do 160 znaků)
 
 ```
-Nonstop taxi Lovosice. Jezdíme i v noci za stejnou cenu jako přes den.
+Taxi Lovosice. Jezdíme i v noci za stejnou cenu jako přes den.
 Jitka a Mára, manželé za volantem přes 30 let. Platba kartou, hotově i QR.
 ```
 
@@ -36,7 +36,8 @@ Jitka a Mára, manželé za volantem přes 30 let. Platba kartou, hotově i QR.
 Mára Taxi je rodinná taxislužba v Lovosicích. Za volantem jsou manželé
 Jitka a Mára, kteří vozí zákazníky už přes třicet let.
 
-Jezdíme nonstop, 24 hodin denně včetně nocí ve všední dny a o svátcích.
+Jezdíme i v noci. O víkendu nás zastihnete prakticky vždy, na noční
+jízdu ve všední den je lepší zavolat s předstihem a domluvit se na čase.
 Za noční jízdu neúčtujeme příplatek, platí stejná cena jako přes den.
 Cenu řekneme předem po telefonu, ještě než nastoupíte.
 
@@ -69,7 +70,8 @@ a Ústí nad Labem. Jezdíme i na letiště Praha.
       jako lovosickou.
 - [ ] Oblast: Lovosice, Terezín, Libochovice, Třebenice,
       Roudnice nad Labem, Ústí nad Labem
-- [ ] Doba: **nonstop**
+- [ ] Doba: **zadat podle skutečnosti**, ne nonstop. Špatně uvedená
+      otevírací doba je nejrychlejší cesta k negativní recenzi.
 - [ ] Obě telefonní čísla
 - [ ] Odkaz na web
 - [ ] Nahrát fotky obou vozů (zvenku, interiér)
@@ -83,7 +85,7 @@ Třebenice**, což už neplatí.
 - [ ] Název na **Mára Taxi**
 - [ ] Město na **Lovosice**
 - [ ] Doplnit druhé telefonní číslo
-- [ ] Doplnit provozní dobu nonstop
+- [ ] Doplnit provozní dobu podle skutečnosti
 - [ ] Odpovědět na obě recenze
 
 ### Ostatní katalogy

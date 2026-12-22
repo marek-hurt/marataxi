@@ -1,7 +1,7 @@
 # Mára Taxi - kompletní informace
 
-> Nonstop taxislužba v Lovosicích, Ústecký kraj, Česká republika.
-> Rodinná živnost s více než třicetiletou tradicí.
+> Taxislužba v Lovosicích, Ústecký kraj, Česká republika.
+> Rodinná živnost s více než třicetiletou tradicí. Jezdíme i v noci.
 
 ## Základní informace
 
@@ -17,12 +17,13 @@
 
 ## Provozní doba
 
-| Den | Provozní doba |
-|-----|---------------|
-| Pondělí - Neděle | NONSTOP, 24 hodin denně |
+Pevnou zavírací dobu nemáme. Přes den jezdíme bez objednání.
 
-Jezdíme i v noci ve všední dny, o víkendech a o svátcích. Noční jízdy
-nejsou příplatková výjimka, ale běžná součást provozu.
+Noční jízdy o víkendu zvládneme prakticky vždy. Ve všední den je po
+půlnoci v Lovosicích klid, takže je lepší zavolat s předstihem
+a domluvit se na čase.
+
+Noční jízda stojí stejně jako denní, příplatek za noc neúčtujeme.
 
 ## Ceny
 
@@ -43,7 +44,7 @@ Oba vozy jsou klimatizované a udržované v čistotě.
 
 ## Služby
 
-- Nonstop a noční přeprava po Lovosicích
+- Noční přeprava po Lovosicích
 - Jízdy po městě: k lékaři, na nádraží, na úřad, domů z restaurace či oslavy
 - Odvoz na letiště Praha
 - Dlouhé trasy po dohodě (Ústí nad Labem a dál)
@@ -73,9 +74,10 @@ Naše taxislužba nikdy nebyla pračkou na peníze. Vždycky jen poctivým
 
 ## Často kladené otázky
 
-**Jezdíte opravdu nonstop?**
-Ano. Telefon bereme 24 hodin denně, 7 dní v týdnu, včetně nocí ve všední
-dny a o svátcích. Nejsme žádná lama.
+**Jezdíte i v noci?**
+Jezdíme. O víkendu nás zastihnete skoro vždycky. Ve všední den je po
+půlnoci v Lovosicích klid, tak si radši zavolejte s předstihem
+a domluvíme se.
 
 **Platí se v noci víc?**
 Ne. Noční jízda stojí stejně jako ta v poledne, příplatek za noc neúčtujeme.
@@ -95,5 +97,6 @@ je vhodnější Škoda Superb.
 Ano, jezdíme na letiště Praha. Cenu domluvíme předem po telefonu.
 
 **Jak si objednám jízdu?**
-Stačí zavolat na 737 526 664 nebo 776 295 860. Žádné objednání
-s předstihem není potřeba.
+Stačí zavolat na 737 526 664 nebo 776 295 860. Přes den není objednání
+s předstihem potřeba, na noční jízdu ve všední den je lepší se domluvit
+dopředu.

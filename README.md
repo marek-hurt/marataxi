@@ -61,7 +61,7 @@ dostat nedá.
 1. Založit na [business.google.com](https://business.google.com) zápis „Mára Taxi“
 2. Kategorie: **Taxislužba** (hlavní), vedlejší *Letištní přeprava*
 3. Oblast působení: Lovosice, Terezín, Libochovice, Třebenice, Roudnice nad Labem
-4. Otevírací doba: **nonstop**
+4. Otevírací doba: **podle skutečnosti** (ne nonstop)
 5. Telefon a odkaz na web - stejná čísla jako na stránce
 6. Nahrát 5-10 fotek auta (zvenku, interiér, čisté sedačky)
 7. Ověřit zápis pohlednicí nebo telefonem
@@ -93,7 +93,7 @@ nesrovnalosti v telefonu nebo adrese pozici zhoršují.
 
 - Titulek s městem i telefonem - konkurence cílí titulkem na dvě města naráz,
   tenhle míří jen na „taxi Lovosice“
-- `LocalBusiness` strukturovaná data: telefon, oblast, nonstop doba, platby
+- `LocalBusiness` strukturovaná data: telefon, oblast, provozní doba, platby
 - Popisek (meta description) s městem, čísly a třicetiletou praxí
 - Jeden soubor bez externích skriptů a fontů → maximální rychlost načtení
 - Mobilní zobrazení s telefonem jako hlavním prvkem
